@@ -75,6 +75,13 @@ export const products = [
     active: true
   },
   {
+    id: "kippu",
+    title: "Kippu",
+    icon: "/images/products/kippu/icon.png",
+    description: "Falling number dominoes. Line up tiles that add up to ten and they clear. Named after the Japanese train ticket, whose four-digit number passengers turn into ten. Free to play on Mac, iPhone and iPad.",
+    active: true
+  },
+  {
     id: "networknotes",
     title: "Network Notes",
     icon: "/images/products/networknotes/icon.png",

@@ -1,0 +1,407 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AppFAQ from "../../components/AppFAQ.astro";
+import AppStoreCTA from "../../components/AppStoreCTA.astro";
+
+const icon = "/images/products/kippu/icon.png";
+---
+
+<BaseLayout
+  title="Kippu — Falling Number Dominoes"
+  description="Dominoes fall, two numbers at a time. Line up tiles that add up to ten and they clear. A number game from a Japanese train-ticket pastime, for Mac, iPhone and iPad."
+>
+
+  <!-- Hero -->
+  <section class="product-hero fade-in">
+    <img src={icon} alt="Kippu" class="product-icon" />
+    <h1>Kippu</h1>
+    <p class="tagline"><span translate="no" lang="ja">切符</span> · a ticket to ten</p>
+    <p class="hero-sub">
+      Dominoes fall into the tray, two numbers at a time. Move them, turn them and drop them so the
+      tiles touching in a straight line add up to exactly ten. Then they clear, the tiles above fall,
+      and sometimes they make another ten.
+    </p>
+    <div class="hero-meta">Mac, iPhone and iPad &nbsp;·&nbsp; Free to play &nbsp;·&nbsp; Full Game one-time purchase</div>
+    <AppStoreCTA app="kippu" />
+  </section>
+
+  <!-- The story -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">🎫</div>
+    <div class="feature-body">
+      <h2>Why it's called Kippu.</h2>
+      <p>
+        <em>Kippu</em> (<span lang="ja">切符</span>) is Japanese for a train ticket. Paper tickets in
+        Japan carry a four-digit number, and passengers pass the ride by turning those four digits into
+        10, with adding, subtracting, multiplying and dividing. It's called the ten puzzle
+        (<span lang="ja">テンパズル</span>), and children play it with car number plates too.
+      </p>
+      <div class="convert-grid">
+        <div class="convert-item"><strong>1 2 3 6</strong><span>the ticket number</span></div>
+        <div class="convert-item"><strong>(3 − 1) × 6 − 2</strong><span>one way to make it</span></div>
+        <div class="convert-item"><strong>= 10</strong><span>ticket solved</span></div>
+      </div>
+      <p>
+        Kippu takes the same idea and makes it fall. You only need to add, but the numbers keep coming.
+      </p>
+    </div>
+  </section>
+
+  <!-- How it plays -->
+  <section class="feature-section fade-in alt">
+    <div class="feature-icon">🔟</div>
+    <div class="feature-body">
+      <h2>Make ten, then make it again.</h2>
+      <p>
+        Tiles touching in a straight line, across or down, clear when they add up to exactly ten. Two
+        tiles count, and so do longer lines. When a line clears, the tiles above drop, and if that makes
+        another ten, it's a chain. Chains score big. Every 12 tiles the level goes up and the dominoes
+        fall a little faster.
+      </p>
+      <div class="convert-grid">
+        <div class="convert-item"><strong>3 + 7</strong><span>two tiles</span></div>
+        <div class="convert-item"><strong>2 + 5 + 3</strong><span>a longer line</span></div>
+        <div class="convert-item"><strong># + 3</strong><span>a wild fills the gap</span></div>
+        <div class="convert-item"><strong>Chain ×2</strong><span>tiles fall, ten again</span></div>
+      </div>
+      <p class="detail-note">
+        Numbers that add up to ten share a colour (1 and 9, 2 and 8, and so on), so pairs are easy to
+        spot. Keep a domino in Hold for later, and watch Next to plan ahead.
+      </p>
+    </div>
+  </section>
+
+  <!-- Modes -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">🎮</div>
+    <div class="feature-body">
+      <h2>Four ways to play.</h2>
+      <ul class="feature-list">
+        <li><strong>Endless</strong> — free. Play as long as you can and beat your best.</li>
+        <li><strong>Daily Challenge</strong> — everyone in the world gets the same dominoes, with a new set every day at noon GMT, and a daily leaderboard.</li>
+        <li><strong>Make Fifteen</strong> — lines must add up to 15. For when ten gets easy.</li>
+        <li><strong>Calm</strong> — nothing falls until you drop it. Take all the time you like.</li>
+      </ul>
+      <p class="detail-note">
+        Seven themes: Ticket and Night Train are free; Sakura, Azulejo, Mahjong, Lacquer and Classic
+        Dominoes come with the Full Game.
+      </p>
+    </div>
+  </section>
+
+  <!-- Devices -->
+  <section class="feature-section fade-in alt">
+    <div class="feature-icon">📱</div>
+    <div class="feature-body">
+      <h2>Mac, iPhone and iPad.</h2>
+      <p>
+        On iPhone and iPad, drag the tray to move a domino, tap to turn it and flick down to drop it.
+        On a Mac, or an iPad with a keyboard, use the arrow keys and Space. One purchase covers every
+        device signed in with the same Apple Account.
+      </p>
+      <p class="detail-note">
+        Kippu is in English, Japanese, Chinese, Korean, German, French, Dutch, Spanish, Italian,
+        Portuguese, Swedish, Russian and Arabic.
+      </p>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">🔒</div>
+    <div class="feature-body">
+      <h2>No ads, no account, no tracking.</h2>
+      <p>
+        Your scores and statistics stay on your device. Kippu only contacts Apple: the App Store when
+        you buy or restore the Full Game, and Game Center for the leaderboards if you are signed in to it.
+        <a href="/privacy/kippu">Privacy policy</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing-section fade-in">
+    <h2>Simple, honest pricing.</h2>
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>Kippu</h3>
+        <div class="price">Free</div>
+        <div class="price-detail">no ads, no time limit</div>
+        <ul>
+          <li>Endless mode</li>
+          <li>Ticket and Night Train themes</li>
+          <li>Game Center leaderboard</li>
+          <li>Best scores and statistics</li>
+        </ul>
+      </div>
+      <div class="pricing-card featured">
+        <h3>Full Game</h3>
+        <div class="price">$4.99</div>
+        <div class="price-detail">one-time purchase · no subscription</div>
+        <ul>
+          <li>Everything in the free game</li>
+          <li>Daily Challenge with streaks</li>
+          <li>Make Fifteen and Calm modes</li>
+          <li>Five more themes</li>
+          <li>Full statistics and progress chart</li>
+          <li>One purchase · all your devices</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <AppFAQ items={[
+    {
+      question: "How do I play?",
+      answer: "Dominoes fall into the tray, two numbers at a time. Move and turn each one before it lands. Tiles touching in a straight line, across or down, that add up to exactly ten vanish. The game ends when the tray fills to the top."
+    },
+    {
+      question: "What does Kippu mean?",
+      answer: "Kippu (切符) is Japanese for a train ticket. In Japan, people pass the time on the train by making 10 from the four-digit number printed on their ticket, a pastime called the ten puzzle. The game is named after it."
+    },
+    {
+      question: "What is the # tile?",
+      answer: "A wild. It becomes whatever number the line needs, so a # beside a 3 clears as 7 + 3. Wilds are rare."
+    },
+    {
+      question: "When does the Daily Challenge change?",
+      answer: "Every day at noon GMT, at the same moment everywhere in the world, so everyone plays the same dominoes and the daily leaderboard is fair."
+    },
+    {
+      question: "Is there a subscription?",
+      answer: "No. Endless mode is free, with no ads. The Full Game is a one-time purchase of $4.99 that unlocks the Daily Challenge, Make Fifteen, Calm, five more themes and full statistics on all your devices."
+    }
+  ]} />
+
+</BaseLayout>
+
+<style>
+  .product-hero {
+    text-align: center;
+    padding: 4rem 0 3rem;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .product-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    margin-bottom: 1.5rem;
+  }
+
+  .product-hero h1 { font-size: 2.75rem; margin-bottom: 0.5rem; }
+
+  .tagline {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 1rem;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-meta { font-size: 0.9rem; color: var(--gray); }
+
+  /* Feature sections */
+  .feature-section {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3.5rem 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .feature-section.alt {
+    background: var(--gray-light);
+    max-width: 100%;
+    padding: 3.5rem 1.5rem;
+    margin: 0;
+    border-bottom: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+
+  .feature-section.alt > * { max-width: 450px; }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+    width: 56px;
+    text-align: center;
+    padding-top: 0.25rem;
+  }
+
+  .feature-body { flex: 1; }
+  .feature-body h2 { font-size: 1.6rem; margin-bottom: 1rem; }
+  .feature-body p { font-size: 1.05rem; line-height: 1.7; margin-bottom: 1rem; }
+
+  .detail-note {
+    font-size: 0.95rem !important;
+    color: var(--gray) !important;
+    font-style: italic;
+    border-left: 3px solid var(--blue-light);
+    padding-left: 1rem;
+  }
+
+  /* Convert examples */
+  .convert-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+  }
+
+  .convert-item {
+    background: #fff;
+    border: 1px solid var(--gray-light);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+  }
+
+  .convert-item span { color: var(--blue); font-weight: 600; }
+
+  /* Temperature list */
+  .temp-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .temp-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .temp-label {
+    display: inline-block;
+    min-width: 64px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  /* Pan grid */
+  .pan-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.25rem 0;
+  }
+
+  .pan-card {
+    background: var(--gray-light);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+
+  .pan-card h3 {
+    font-size: 0.9rem;
+    color: var(--blue);
+    margin-bottom: 0.4rem;
+  }
+
+  .pan-card p { font-size: 0.88rem; color: var(--gray-dark); line-height: 1.5; margin: 0; }
+
+  /* Feature list */
+  .feature-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+  }
+
+  .feature-list li {
+    padding: 0.6rem 0;
+    padding-left: 1.25rem;
+    font-size: 1rem;
+    color: var(--gray-dark);
+    border-bottom: 1px solid var(--gray-light);
+    position: relative;
+  }
+
+  .feature-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--blue);
+  }
+
+  /* Pricing */
+  .pricing-section {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 3.5rem 0;
+    text-align: center;
+    border-bottom: none;
+  }
+
+  .pricing-section h2 { font-size: 1.6rem; margin-bottom: 2rem; }
+
+  .pricing-cards { display: flex; justify-content: center; }
+
+  .pricing-card {
+    flex: 1;
+    max-width: 360px;
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    text-align: left;
+  }
+
+  .pricing-card.featured { background: var(--blue); color: #fff; }
+  .pricing-card h3 { font-size: 1rem; margin-bottom: 0.75rem; color: rgba(255,255,255,0.8); }
+
+  .price { font-size: 2.5rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .price-detail { font-size: 0.8rem; opacity: 0.8; margin-bottom: 1rem; }
+
+  .pricing-card ul { list-style: none; padding: 0; margin-top: 1rem; }
+
+  .pricing-card ul li {
+    font-size: 0.9rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+  }
+
+  .pricing-card ul li::before { content: "✓  "; }
+
+  /* Waitlist */
+  .waitlist-section { padding: 1rem 0 3rem; border-bottom: none; }
+
+  .privacy-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-top: -1.5rem;
+  }
+
+  .privacy-note a { color: var(--gray-dark); text-decoration: underline; }
+  .privacy-note a:hover { color: var(--blue); }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .feature-section,
+    .feature-section.alt { flex-direction: column; gap: 1.25rem; }
+    .convert-grid,
+    .pan-grid { grid-template-columns: 1fr; }
+  }
+</style>

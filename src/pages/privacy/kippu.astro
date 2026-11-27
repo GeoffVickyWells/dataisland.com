@@ -1,0 +1,113 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+const updated = "27 November 2026";
+---
+
+<BaseLayout
+  title="Kippu — Privacy Policy"
+  description="Privacy policy for Kippu, the falling number dominoes game for Mac, iPhone and iPad by DataIsland Software LLC."
+>
+
+  <section class="legal fade-in">
+    <div class="breadcrumb"><a href="/privacy">← All Privacy Policies</a></div>
+
+    <h1>Kippu — Privacy Policy</h1>
+    <p class="meta">DataIsland Software LLC &nbsp;·&nbsp; Last updated: {updated}</p>
+
+    <p>
+      Kippu is a falling number dominoes game for Mac, iPhone and iPad. This policy explains what data
+      Kippu uses, what is stored on your device, and what, if anything, leaves it.
+    </p>
+
+    <h2>Summary</h2>
+    <p>
+      <strong>Kippu does not collect personal data and makes no network requests while you play.</strong>
+      The app has no server, no account, no ads and no analytics.
+    </p>
+
+    <h2>What Is Stored on Your Device</h2>
+    <ul>
+      <li><strong>Your results</strong>: best scores, games played, Daily Challenge results and streaks, used for the statistics screen</li>
+      <li><strong>Your choices</strong>: theme, sound and other settings</li>
+    </ul>
+    <p>
+      These are stored in the app's own storage on your device (UserDefaults). They are not synced
+      to iCloud and are never sent to DataIsland.
+    </p>
+
+    <h2>What Leaves Your Device</h2>
+
+    <h3>Playing: Nothing</h3>
+    <p>
+      The dominoes, including each day's Daily Challenge set, are made on your device. Nothing is
+      downloaded while you play.
+    </p>
+
+    <h3>Buying the Full Game</h3>
+    <p>
+      When you buy or restore the Full Game, the purchase is handled entirely by Apple's App Store.
+      DataIsland receives no payment details or personal information from Apple about you.
+    </p>
+
+    <h3>Game Center Leaderboards (Optional)</h3>
+    <p>
+      If you are signed in to Game Center, Kippu sends your score at the end of a game to Apple's
+      Game Center so it can appear on that mode's leaderboard under your Game Center nickname. This is
+      handled by Apple under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a>.
+      DataIsland does not receive your Game Center details. If you are not signed in, nothing is sent.
+    </p>
+
+    <h2>What Kippu Does Not Do</h2>
+    <ul>
+      <li>Does not transmit any data to DataIsland's servers</li>
+      <li>Does not send anything to Game Center unless you are signed in to it</li>
+      <li>Does not require an account or login</li>
+      <li>Does not show ads or track you across apps and websites</li>
+      <li>Does not collect analytics or usage statistics</li>
+      <li>Does not access your contacts, photos, location, files or microphone</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>
+      Kippu collects no information from anyone, including children.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      If we make material changes to this policy, we will update the "Last updated" date above.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy:<br />
+      <a href="mailto:support@dataisland.com">support@dataisland.com</a><br />
+      DataIsland Software LLC
+    </p>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .legal {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 0 5rem;
+    border-bottom: none;
+  }
+
+  .breadcrumb { margin-bottom: 2rem; font-size: 0.9rem; }
+
+  .legal h1 { font-size: 2.1rem; margin-bottom: 0.5rem; }
+  .meta { font-size: 0.9rem; color: var(--gray); margin-bottom: 2rem; }
+
+  .legal h2 { margin-top: 2.25rem; margin-bottom: 0.6rem; font-size: 1.2rem; }
+  .legal h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 600; }
+  .legal p  { font-size: 1rem; line-height: 1.7; margin-bottom: 0.9rem; }
+
+  ul {
+    margin: 0.5rem 0 1rem 1.25rem;
+    color: var(--gray-dark);
+  }
+
+  ul li { margin-bottom: 0.4rem; font-size: 0.97rem; line-height: 1.5; }
+</style>
