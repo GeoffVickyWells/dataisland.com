@@ -111,7 +111,7 @@ const jsonLd = {
                   <h3>{app.title}</h3>
                   <p>{app.description}</p>
                   <div class="app-links">
-                    {listing && <a href={listing.url} class="btn-store">Get it on the Mac App Store</a>}
+                    {listing && <a href={listing.url} class="btn-store">Get it on the {listing.store ?? "Mac App Store"}</a>}
                     <a href={`/products/${app.id}`} class="btn-more">Learn more →</a>
                   </div>
                   {listing && <p class="price">{listing.price}</p>}

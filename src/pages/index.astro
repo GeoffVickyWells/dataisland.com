@@ -12,7 +12,8 @@ import { products, appStore } from "../data/products.js";
     </p>
     <p class="hero-launch">
       Now on the Mac App Store: <strong>FusionMD</strong>, <strong>KitchenCalc</strong>
-      and <strong>Network Notes</strong>.
+      and <strong>Network Notes</strong>. New: <strong><a href="/products/morph">Morph</a></strong>,
+      a word ladder game for Mac, iPhone and iPad.
     </p>
   </section>
 
@@ -36,7 +37,7 @@ import { products, appStore } from "../data/products.js";
         )}
         {appStore[product.id] && (
           <a href={appStore[product.id].url} class="cta store">
-            Get it on the Mac App Store
+            Get it on the {appStore[product.id].store ?? "Mac App Store"}
           </a>
         )}
       </div>

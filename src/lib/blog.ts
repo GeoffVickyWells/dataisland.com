@@ -41,6 +41,12 @@ export const topics: Record<string, { label: string; blurb: string; tint: string
     tint: "#e4f4f4",
     ink: "#167a7a",
   },
+  games: {
+    label: "Games",
+    blurb: "Word games and puzzles, and how we make them.",
+    tint: "#fff6d9",
+    ink: "#9a6b00",
+  },
   publishing: {
     label: "Publishing",
     blurb: "Taking a manuscript all the way to ePub and print.",
