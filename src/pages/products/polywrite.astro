@@ -7,19 +7,20 @@ const icon = "/images/products/polywrite/icon.png";
 ---
 
 <BaseLayout
-  title="PolyWrite — The Writing App TextEdit Should Have Been"
-  description="PolyWrite is a native Mac writing app with plain text, rich text, and Markdown — AI assistant, Apple Translation, 24 themes, and spell check in every language. $9.99, one-time purchase."
+  title="PolyWrite — Write in Any Language"
+  description="PolyWrite is a native Mac writing app with plain text, rich text, and Markdown — right-to-left writing, spell check in 44 languages, checklists and tables, AI assistant, Apple Translation and 24 themes. $9.99, one-time purchase."
 >
 
   <!-- Hero -->
   <section class="product-hero fade-in">
     <img src={icon} alt="PolyWrite" class="product-icon" />
     <h1>PolyWrite</h1>
-    <p class="tagline">The writing app TextEdit should have been.</p>
+    <p class="tagline">Write in any language.</p>
     <p class="hero-sub">
       A native Mac editor that handles plain text, rich text, and Markdown in one window.
-      Automatic spell check in every language, AI writing assistance, Apple Translation,
-      24 rainbow themes, and a clean interface that stays out of your way.
+      Right-to-left writing, spell check in 44 languages, on-device translation that keeps
+      your formatting, checklists and tables, Apple Intelligence, 24 rainbow themes, and a
+      clean interface that stays out of your way.
     </p>
     <div class="hero-meta">macOS 14 Sonoma or later &nbsp;·&nbsp; 30-day free trial &nbsp;·&nbsp; $9.99 one-time purchase</div>
     <AppStoreCTA />
@@ -35,7 +36,7 @@ const icon = "/images/products/polywrite/icon.png";
     <div class="level">
       <div class="level-num">02</div>
       <h3>Rich Text</h3>
-      <p>Full RTF editing — bold, italic, underline, strikethrough, fonts, colors, highlight, links, alignment, lists, and images. Opens .rtf, .docx, and .html files. The replacement for TextEdit's rich text mode.</p>
+      <p>Full RTF editing — bold, italic, underline, strikethrough, fonts, colors, highlight, links, alignment, lists, checklists, tables, and images. Opens .rtf, .docx, and .html files. The replacement for TextEdit's rich text mode.</p>
     </div>
     <div class="level">
       <div class="level-num">03</div>
@@ -55,7 +56,7 @@ const icon = "/images/products/polywrite/icon.png";
       </p>
       <div class="mini-feature-grid">
         <div class="mini-feature">
-          <h3>Spell Check in Every Language at Once</h3>
+          <h3>Spell Check in 44 Languages at Once</h3>
           <p>Type a sentence in French, then one in Japanese, then one in Arabic. PolyWrite checks spelling in all of them simultaneously — no language picker, no switching, no setup.</p>
         </div>
         <div class="mini-feature">
@@ -187,6 +188,36 @@ const icon = "/images/products/polywrite/icon.png";
     </div>
   </section>
 
+  <!-- Feature: Checklists & Tables -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">☑️</div>
+    <div class="feature-body">
+      <h2>Checklists and tables, without opening Pages.</h2>
+      <p>
+        Shopping lists, packing lists, to-dos, price comparisons — the everyday documents
+        that used to send you to a bigger app.
+      </p>
+      <div class="mini-feature-grid">
+        <div class="mini-feature">
+          <h3>Checklists You Tick with a Click</h3>
+          <p>Select some lines and choose Format → Checklist (⇧⌘L). Click a box to tick it off; click again to untick. Press Return for the next item, or Return on an empty item to finish the list.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>Checklists That Travel</h3>
+          <p>The boxes (☐ ☑) are ordinary characters, so your list looks the same in RTF, Word, plain text, an email, or someone else's app.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>Tables</h3>
+          <p>Format → Table… adds a table and opens the Table panel: rows, columns, borders, cell colors, and merged cells. Press Tab to move to the next cell.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>In Markdown Too</h3>
+          <p>In Markdown mode, Checklist adds <code>- [ ]</code> task items and Table… inserts a starter table, ready for FusionMD or any Markdown tool.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Feature: What else -->
   <section class="feature-section fade-in alt">
     <div class="feature-icon">⚡</div>
@@ -292,7 +323,7 @@ const icon = "/images/products/polywrite/icon.png";
   <AppFAQ items={[
     {
       question: "How is PolyWrite different from TextEdit?",
-      answer: "TextEdit hasn't changed meaningfully in over a decade. PolyWrite adds: 24 rainbow themes, an AI writing assistant, Apple Translation, Markdown mode, automatic language detection, right-to-left writing support, simultaneous multilingual spell check, strikethrough formatting, text highlight color, hyperlinks (⌘K), a Format menu with case transformation, plain-text copy (⌘C) with formatting preserved on ⇧⌘C, a live word count, font size control in Settings, a default document format preference, and a one-step handoff to FusionMD for publishing. It opens and saves all the same file formats TextEdit does."
+      answer: "TextEdit hasn't changed meaningfully in over a decade. PolyWrite adds: 24 rainbow themes, an AI writing assistant, Apple Translation, Markdown mode, automatic language detection, right-to-left writing support, simultaneous multilingual spell check, checklists you tick with a click, tables, strikethrough formatting, text highlight color, hyperlinks (⌘K), a Format menu with case transformation, plain-text copy (⌘C) with formatting preserved on ⇧⌘C, a live word count, font size control in Settings, a default document format preference, and a one-step handoff to FusionMD for publishing. It opens and saves all the same file formats TextEdit does."
     },
     {
       question: "Can I use PolyWrite without setting up AI?",

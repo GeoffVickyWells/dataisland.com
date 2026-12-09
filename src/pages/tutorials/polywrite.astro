@@ -27,7 +27,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         <ol>
           <li><a href="#t1">Opening &amp; saving files</a></li>
           <li><a href="#t2">Switching between modes</a></li>
-          <li><a href="#t3">Rich text formatting</a></li>
+          <li><a href="#t3">Rich text, checklists &amp; tables</a></li>
           <li><a href="#t4">Themes &amp; appearance</a></li>
           <li><a href="#t5">International writing &amp; RTL</a></li>
           <li><a href="#t6">AI writing assistant</a></li>
@@ -139,25 +139,25 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         <!-- ─── Tutorial 3 ─────────────────────────────────────────── -->
         <section class="tut-section" id="t3">
           <h2><span class="num">3</span> Rich Text Formatting</h2>
-          <p class="goal">What you'll learn: applying and removing formatting in Rich Text mode, using colors, adding links, and the Format menu.</p>
+          <p class="goal">What you'll learn: applying and removing formatting in Rich Text mode, using colors, lists, checklists, tables, links, and the Format menu.</p>
 
-          <h3>The formatting toolbar</h3>
+          <h3>The formatting bar</h3>
           <p>
-            In Rich Text mode, a second toolbar appears below the main toolbar. Left to right:
+            In Rich Text mode, a formatting bar appears under the window title. Left to right:
           </p>
           <ul>
-            <li><strong>Font picker</strong> — click to open a searchable list of all installed fonts</li>
-            <li><strong>Size field + stepper</strong> — type a size or use ▲▼ to change it</li>
+            <li><strong>¶ Paragraph styles</strong> — choose a saved paragraph style, or save the current one</li>
             <li><strong>B / I / U / S</strong> — Bold (⌘B), Italic (⌘I), Underline (⌘U), Strikethrough (⇧⌘X)</li>
-            <li><strong>Link (⌘K)</strong> — add or remove a hyperlink on the selected text</li>
+            <li><strong>Text color</strong> — the solid swatch; sets the color of the selected text</li>
+            <li><strong>Highlight color</strong> — the swatch with the slashed A; sets the color behind the selected text</li>
+            <li><strong>Font, typeface and size</strong> — e.g. Helvetica · Light · 12</li>
             <li><strong>Alignment</strong> — Left, Center, Right, Justify</li>
-            <li><strong>Bullet List / Numbered List</strong> — real, working lists — see <a href="#lists">Creating Lists</a> below</li>
-            <li><strong>Indent</strong> — Decrease indent / Increase indent</li>
-            <li><strong>Writing direction</strong> — a two-headed arrow icon (⇄) near the right end of the toolbar; toggles right-to-left text flow for Arabic, Hebrew, Urdu, etc. Not to be confused with the translate globe (🌐) in the main toolbar above — that one opens a translation sheet (see Tutorial 7)</li>
-            <li><strong>Text Color</strong> — color swatch labeled "Text"; sets character foreground color</li>
-            <li><strong>Highlight Color</strong> — color swatch labeled "Highlight"; sets character background color</li>
-            <li><strong>Zoom</strong> — Zoom Out, zoom percentage (click for Actual Size), Zoom In (⌘−, ⌘0, ⌘+)</li>
+            <li><strong>Lists</strong> — the list button and its menu: bullets (–, ●, ■, ✓) or numbering (1. 2. 3., A. B. C., i. ii. iii. and more) — see <a href="#lists">Creating Lists</a> below</li>
+            <li><strong>Line spacing</strong> — 1.0, 1.5, 2.0 and more</li>
           </ul>
+          <p>
+            Links, checklists, tables, zoom and writing direction live in the menu bar and status bar rather than the formatting bar: see <a href="#checklists">Checklists &amp; tables</a>, Hyperlinks below, and Tutorial 5 for right-to-left writing.
+          </p>
 
           <h3>Applying style formatting</h3>
           <ol class="steps">
@@ -169,15 +169,39 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
           <h3 id="lists">Creating Lists</h3>
           <ol class="steps">
-            <li>Click the <strong>Bullet List</strong> or <strong>Numbered List</strong> button (⌥⌘U / ⌥⌘O) — or place your cursor in an existing paragraph first to turn just that paragraph into a list item.</li>
+            <li>Click the <strong>list button</strong> in the formatting bar and choose a bullet or numbering style. (Format → Bullet List, ⌥⌘U, opens the full List panel with every style and prefix option.) Place your cursor in an existing paragraph first to turn just that paragraph into a list item.</li>
             <li>Type your first item, then press <strong>Return</strong> — a new bullet (or the next number) starts automatically on the following line, exactly like every other list-supporting editor.</li>
             <li>Keep typing and pressing Return to add as many items as you want. Numbered lists renumber automatically as you add items.</li>
             <li><strong>To stop the list:</strong> press Return on an empty item (i.e. press Return twice at the end). The list ends and you're back to a normal paragraph — no trailing empty bullet left behind.</li>
-            <li>Click the Bullet List or Numbered List button again on any list paragraph to turn it back into plain text.</li>
+            <li>To turn a list item back into plain text, click at the very start of its text and press <strong>Delete</strong> — the bullet or number disappears.</li>
           </ol>
 
           <div class="tip">
-            <strong>Same shortcut, whichever mode you're in:</strong> ⌥⌘U and ⌥⌘O work in both Rich Text and Markdown mode. In Rich Text they create a real formatted list; in Markdown they insert <code>- </code> / <code>1. </code> prefixes instead, since that's how Markdown represents a list.
+            <strong>In Markdown mode,</strong> ⌥⌘U and ⌥⌘O insert <code>- </code> / <code>1. </code> prefixes instead, since that's how Markdown represents a list.
+          </div>
+
+          <h3 id="checklists">Checklists</h3>
+          <p>Perfect for shopping lists, packing lists and to-dos.</p>
+          <ol class="steps">
+            <li>Type your items, one per line.</li>
+            <li>Select them and choose <strong>Format → Checklist</strong> (⇧⌘L). Each line gets an empty box: ☐</li>
+            <li><strong>Click a box</strong> to tick it off (☑). Click again to untick it.</li>
+            <li>At the end of a checklist line, press <strong>Return</strong> and the next line starts with a fresh box. Press Return on an empty item to finish the list.</li>
+            <li>To remove the boxes, select the lines and choose Format → Checklist again.</li>
+          </ol>
+          <div class="tip">
+            <strong>Your checklists travel.</strong> The boxes are ordinary characters, so a checklist looks the same saved as RTF, Word or plain text, pasted into an email, or opened in someone else's app. Every change can be undone with ⌘Z.
+          </div>
+
+          <h3 id="tables">Tables</h3>
+          <ol class="steps">
+            <li>Put the cursor where the table should go and choose <strong>Format → Table…</strong></li>
+            <li>A table appears, along with the <strong>Table panel</strong>. Use it to set the number of rows and columns, cell alignment, borders and cell background color, or to merge and split cells.</li>
+            <li>Click in a cell and type. Press <strong>Tab</strong> to move to the next cell.</li>
+            <li>Tables are saved in RTF, Word and HTML files.</li>
+          </ol>
+          <div class="tip">
+            <strong>In Markdown mode,</strong> Format → Checklist adds <code>- [ ] </code> task items, and Format → Table… inserts a starter two-column table you can extend.
           </div>
 
           <h3>Text color</h3>
@@ -197,11 +221,11 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <h3>Hyperlinks</h3>
           <ol class="steps">
             <li>Select the text you want to make into a link.</li>
-            <li>Press <strong>⌘K</strong>, or click the link icon (🔗) in the toolbar, or choose <strong>Format → Add Link…</strong></li>
-            <li>A small popover appears. Type or paste the URL and click <strong>Apply</strong>.</li>
+            <li>Press <strong>⌘K</strong>, or choose <strong>Format → Insert Link</strong>.</li>
+            <li>A box asks for the <strong>Link destination</strong>. Type or paste the URL and click <strong>OK</strong>.</li>
             <li>The selected text becomes a clickable link — underlined and shown in the document's link color.</li>
           </ol>
-          <p>To remove a link: click anywhere in the linked text, press <strong>⌘K</strong>, then click <strong>Remove</strong> in the popover.</p>
+          <p>To remove a link: select the linked text, press <strong>⌘K</strong>, then click <strong>Remove Link</strong>.</p>
 
           <h3>Format menu</h3>
           <p>The Format menu (in the menu bar) provides additional text transformations:</p>
@@ -209,7 +233,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
             <thead><tr><th>Command</th><th>What it does</th></tr></thead>
             <tbody>
               <tr><td>Font Panel… (⌘T)</td><td>Opens the system Font Panel for advanced font and style choices</td></tr>
-              <tr><td>Add Link… (⌘K)</td><td>Same as the toolbar link button</td></tr>
+              <tr><td>Checklist (⇧⌘L)</td><td>Adds or removes ☐ boxes on the selected lines</td></tr>
+              <tr><td>Table…</td><td>Inserts a table and opens the Table panel</td></tr>
+              <tr><td>Insert Link (⌘K)</td><td>Adds, changes or removes a link on the selected text</td></tr>
               <tr><td>Make Upper Case</td><td>Converts the selection to ALL CAPITALS</td></tr>
               <tr><td>Make Lower Case</td><td>Converts the selection to lowercase</td></tr>
               <tr><td>Capitalize</td><td>Capitalizes the first letter of each word in the selection</td></tr>
