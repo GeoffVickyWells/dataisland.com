@@ -49,7 +49,7 @@ npm run build
 
 ## Deployment
 
-This site is automatically deployed to Cloudflare Pages on every push to `main`.
+This site is deployed to Cloudflare Pages by direct upload (the Pages project "dataisland" is not connected to GitHub, so pushing does NOT publish). After pushing, run: `npm run build && npx wrangler pages deploy dist --project-name dataisland --branch main`.
 
 - **Build command:** `npm run build`
 - **Build output directory:** `dist/`
