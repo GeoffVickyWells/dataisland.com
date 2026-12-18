@@ -1,0 +1,407 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Drift Tutorials — DataIsland Software"
+  description="Step-by-step guides for Drift, the word association game: the rules, what counts as a link, jumps, challenging the AI, the daily puzzle and leaderboard, endless puzzles and choosing your AI."
+>
+
+  <div class="tut-wrap">
+
+    <div class="tut-header fade-in">
+      <div class="breadcrumb"><a href="/tutorials">← All Tutorials</a></div>
+      <h1>Drift — Tutorials</h1>
+      <p class="intro">
+        Everything you need to play Drift on Mac, iPhone and iPad. Start with the first guide
+        for the rules, or jump to any section using the contents list.
+      </p>
+      <button class="print-btn" onclick="window.print()">Save as PDF / Print</button>
+    </div>
+
+    <div class="tut-layout">
+
+      <nav class="toc">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#t1">Your first puzzle</a></li>
+          <li><a href="#t2">What counts as a link</a></li>
+          <li><a href="#t3">Jumps</a></li>
+          <li><a href="#t4">Challenging the AI</a></li>
+          <li><a href="#t5">When you're stuck</a></li>
+          <li><a href="#t6">Points and par</a></li>
+          <li><a href="#t7">The daily puzzle &amp; leaderboard</a></li>
+          <li><a href="#t8">Endless puzzles &amp; the Full Game</a></li>
+          <li><a href="#t9">Choosing your AI</a></li>
+          <li><a href="#t10">Sharing your result</a></li>
+        </ol>
+      </nav>
+
+      <div class="tut-content">
+
+        <section class="tut-section" id="t1">
+          <h2><span class="num">1</span> Your First Puzzle</h2>
+          <p class="goal">What you'll learn: the one rule of Drift, and how to enter a word.</p>
+
+          <p>
+            Every puzzle gives you a start word and a goal word, for example
+            <strong>cork → sky</strong>. Type a word that most people would link with the word
+            before it, and keep going until you reach the goal.
+          </p>
+
+          <table>
+            <thead><tr><th>Step</th><th>Word</th><th>Why it counts</th></tr></thead>
+            <tbody>
+              <tr><td>Start</td><td>cork</td><td></td></tr>
+              <tr><td>1</td><td>jar</td><td>a cork goes with a jar</td></tr>
+              <tr><td>2</td><td>glass</td><td>a jar is made of glass</td></tr>
+              <tr><td>3</td><td>sunlight</td><td>sunlight shines through glass</td></tr>
+              <tr><td>4</td><td>sky</td><td>sunlight comes from the sky, the goal</td></tr>
+            </tbody>
+          </table>
+
+          <h3>Steps</h3>
+          <ol class="steps">
+            <li><strong>Read the goal.</strong> The start and goal words are at the top, with par: the number of steps in one natural route.</li>
+            <li><strong>Type the next word</strong> in the box and press <strong>Drift</strong> (or Return).</li>
+            <li><strong>Read the verdict.</strong> If the word counts it joins your chain, with a line saying how it's linked, such as "cork goes with jar". If not, Drift says why.</li>
+            <li><strong>Keep going</strong> until you type the goal word. Under the box, "Heading for sky" reminds you where you're going.</li>
+          </ol>
+
+          <div class="tip">
+            <strong>Words, not spellings.</strong> Drift isn't about changing letters. It's about
+            the way words go together in everyday life: bread and cheese, pig and ham, rope and knot.
+          </div>
+        </section>
+
+        <section class="tut-section" id="t2">
+          <h2><span class="num">2</span> What Counts as a Link</h2>
+          <p class="goal">What you'll learn: which moves are allowed, and what the messages mean.</p>
+
+          <ul>
+            <li><strong>Things that go together:</strong> bread → cheese, cork → jar.</li>
+            <li><strong>A kind of, or a part of:</strong> poodle → dog, petal → flower.</li>
+            <li><strong>Everyday phrases:</strong> fire → cannon (cannon fire), apple → pie.</li>
+            <li><strong>Another word for the same thing:</strong> pier → dock. It counts as a step, and Drift tells you it means the same.</li>
+          </ul>
+
+          <h3>Moves that don't count</h3>
+          <ul>
+            <li><strong>Opposites:</strong> hot → cold. "Opposites don't count."</li>
+            <li><strong>Drifting through a category:</strong> lemon → fruit → apple. "Drifting through a category isn't allowed": lemon and apple are both kinds of fruit, which would make puzzles too easy.</li>
+            <li><strong>Words you've already used</strong> in this chain.</li>
+            <li><strong>Words that aren't English:</strong> fromage or Käse. English words borrowed from other languages, such as croissant, sushi or macramé, are fine.</li>
+          </ul>
+
+          <div class="tip">
+            <strong>How Drift decides.</strong> Drift has a built-in map of hundreds of thousands of
+            everyday links, made from Open English WordNet and ConceptNet and checked by AI. When you
+            use a link the map doesn't have, the AI you've chosen decides, and Drift remembers the
+            answer so the same move always gets the same verdict.
+          </div>
+        </section>
+
+        <section class="tut-section" id="t3">
+          <h2><span class="num">3</span> Jumps</h2>
+          <p class="goal">What you'll learn: how words with two meanings earn a bonus.</p>
+
+          <p>
+            English is full of words with more than one meaning. Use another word for the same thing
+            to switch meaning, then go somewhere the first word never could, and you've made a
+            <strong>⚡ jump</strong>.
+          </p>
+          <table>
+            <thead><tr><th>Word</th><th>What happened</th></tr></thead>
+            <tbody>
+              <tr><td>pier</td><td>start</td></tr>
+              <tr><td>dock</td><td>another word for pier</td></tr>
+              <tr><td>law ⚡</td><td>the dock is where the accused stands in court: a meaning pier never had</td></tr>
+            </tbody>
+          </table>
+          <p>Each jump adds 10 points and shows as ⚡ in your chain and your shared result.</p>
+        </section>
+
+        <section class="tut-section" id="t4">
+          <h2><span class="num">4</span> Challenging the AI</h2>
+          <p class="goal">What you'll learn: how to argue a move the AI rejected.</p>
+
+          <p>
+            Think a move should count? When Drift rejects a word, a <strong>Challenge</strong> button
+            appears under the message.
+          </p>
+          <ol class="steps">
+            <li><strong>Press Challenge.</strong></li>
+            <li><strong>Make your case</strong> in a sentence or two, for example "A cork is a kind of lid: it closes the top of a bottle."</li>
+            <li><strong>Press Challenge</strong> again. The AI reconsiders and gives its ruling in one sentence.</li>
+          </ol>
+          <p>
+            Win, and the word joins your chain marked <strong>⚖️</strong>. You have two challenges
+            per puzzle. In the daily puzzle each won challenge costs 5 points, so the leaderboard
+            stays fair.
+          </p>
+        </section>
+
+        <section class="tut-section" id="t5">
+          <h2><span class="num">5</span> When You're Stuck</h2>
+          <p class="goal">What you'll learn: the three ways to get unstuck.</p>
+
+          <table>
+            <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Undo</strong></td><td>Clears what you've typed. If the box is empty, it takes back your last word.</td></tr>
+              <tr><td><strong>Hint</strong></td><td>Shows a few words linked to where you are, closest to the goal first. Tap one to play it.</td></tr>
+              <tr><td><strong>Show a path</strong></td><td>Gives up and shows one natural route from start to goal.</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="tut-section" id="t6">
+          <h2><span class="num">6</span> Points and Par</h2>
+          <p class="goal">What you'll learn: how your result is scored.</p>
+
+          <ul>
+            <li><strong>100 points</strong> for reaching the goal.</li>
+            <li><strong>−10</strong> for each step over par.</li>
+            <li><strong>+10</strong> for each ⚡ jump.</li>
+            <li><strong>−5</strong> for each won challenge, in the daily puzzle only.</li>
+          </ul>
+          <p>Every finished puzzle scores at least 10. Beat par and the result says "Under par!".</p>
+        </section>
+
+        <section class="tut-section" id="t7">
+          <h2><span class="num">7</span> The Daily Puzzle &amp; Leaderboard</h2>
+          <p class="goal">What you'll learn: how the daily puzzle and leaderboard work.</p>
+
+          <p>
+            Everyone playing in English gets the same daily puzzle. A new one arrives every day at
+            <strong>noon GMT</strong> (7 am in New York, 4 am in Los Angeles). Press the
+            <strong>calendar</strong> button to return to it at any time. The daily puzzle is always free.
+          </p>
+          <p>
+            If you're signed in to Game Center, your first finish of the day goes to the daily
+            leaderboard. Press the <strong>trophy</strong> button to see how you did against
+            everyone else. If you're not signed in, you can still play; you just won't appear on
+            the board.
+          </p>
+        </section>
+
+        <section class="tut-section" id="t8">
+          <h2><span class="num">8</span> Endless Puzzles &amp; the Full Game</h2>
+          <p class="goal">What you'll learn: the Back, Next and sparkle buttons, and what the Full Game adds.</p>
+
+          <table>
+            <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><strong>›</strong> Next</td><td>An instant new puzzle. Drift keeps a few ready, made in the background.</td></tr>
+              <tr><td><strong>‹</strong> Back</td><td>Returns to puzzles you skipped or played. The last 20 are kept, so nothing is lost.</td></tr>
+              <tr><td><strong>✨</strong> Sparkle</td><td>Makes a brand-new puzzle on the spot with the AI. It takes a few seconds.</td></tr>
+            </tbody>
+          </table>
+          <p>
+            You can play five endless puzzles a day for free. The <strong>Full Game</strong>, a
+            one-time purchase of $4.99, unlocks as many as you like on all your devices, and can
+            be shared with your family through Family Sharing.
+          </p>
+        </section>
+
+        <section class="tut-section" id="t9">
+          <h2><span class="num">9</span> Choosing Your AI</h2>
+          <p class="goal">What you'll learn: the two AI choices, and how to check that yours works.</p>
+
+          <p>Open <strong>Settings</strong> (the gear) and choose:</p>
+          <ul>
+            <li><strong>Apple Intelligence</strong>: free and private, on your device. It needs a device that supports Apple Intelligence, with it turned on in System Settings.</li>
+            <li><strong>OpenRouter</strong>: a larger AI model through your own OpenRouter account. Paste your key (it starts with sk-or-), pick a model, and you pay OpenRouter directly; a day of play usually costs a cent or two.</li>
+          </ul>
+          <p>
+            Press <strong>Save and Check</strong>. Drift asks the AI one quick question and shows
+            "Works" or what went wrong. Your key stays in your device's Keychain and is only sent
+            to OpenRouter; DataIsland never sees it.
+          </p>
+          <div class="tip">
+            <strong>Which is better?</strong> Larger models through OpenRouter are better at spotting
+            everyday phrases and unusual links. Apple Intelligence is free, private, and fine for
+            most play; if it rejects a move you're sure of, challenge it.
+          </div>
+        </section>
+
+        <section class="tut-section" id="t10">
+          <h2><span class="num">10</span> Sharing Your Result</h2>
+          <p class="goal">What you'll learn: how to post your chain without spoiling it.</p>
+
+          <p>
+            After you finish, press <strong>Share result</strong>. Drift shares the puzzle, your
+            steps and points, and a row of marks instead of your words: 〰️ for each step, ⚡ for a
+            jump and ⚖️ for a won challenge, ending with ⚓. Friends can see how you did without
+            seeing your route.
+          </p>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+</BaseLayout>
+
+<style>
+  .tut-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.25rem 1.5rem 5rem;
+  }
+
+  .tut-header { margin-bottom: 1.25rem; }
+
+  .breadcrumb { margin-bottom: 0.75rem; font-size: 0.9rem; }
+  .breadcrumb a { color: var(--blue); }
+
+  .tut-header h1 { font-size: 2.25rem; margin-bottom: 0.75rem; }
+
+  .intro {
+    font-size: 1.05rem;
+    color: var(--gray-dark);
+    line-height: 1.7;
+    max-width: 640px;
+    margin-bottom: 1.25rem;
+  }
+
+  .print-btn {
+    background: var(--blue);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  .print-btn:hover { background: #005fa3; }
+
+  .tut-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 3rem;
+    align-items: start;
+    animation: layout-enter 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.0s both;
+  }
+
+  @keyframes layout-enter {
+    from { opacity: 0; transform: translateY(60px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  .toc {
+    position: sticky;
+    top: 2rem;
+    background: var(--gray-light);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.25rem 1.5rem;
+  }
+
+  .toc h2 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--gray);
+    margin-bottom: 0.75rem;
+  }
+
+  .toc ol { list-style: decimal; padding-left: 1.2rem; margin: 0; }
+  .toc li { margin-bottom: 0.45rem; }
+  .toc a { font-size: 0.88rem; color: var(--gray-dark); text-decoration: none; line-height: 1.4; display: block; }
+  .toc a:hover { color: var(--blue); }
+
+  .tut-section {
+    padding-bottom: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .tut-section:last-child { border-bottom: none; margin-bottom: 0; }
+
+  .tut-section h2 {
+    font-size: 1.45rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.8rem;
+    height: 1.8rem;
+    background: var(--blue);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.9rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .goal {
+    font-size: 0.95rem;
+    color: var(--gray-dark);
+    font-style: italic;
+    margin-bottom: 1.25rem;
+    padding-left: 2.4rem;
+  }
+
+  .tut-section h3 { font-size: 1.05rem; margin: 1.25rem 0 0.5rem; color: var(--blue); }
+  .tut-section p  { font-size: 0.97rem; line-height: 1.75; margin-bottom: 0.75rem; }
+
+  .steps { padding-left: 1.4rem; margin-bottom: 1rem; }
+  .steps li { font-size: 0.97rem; line-height: 1.75; margin-bottom: 0.6rem; }
+
+  .tut-section ul  { padding-left: 1.4rem; margin-bottom: 1rem; }
+  .tut-section ul li { font-size: 0.97rem; line-height: 1.7; margin-bottom: 0.45rem; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    margin: 1rem 0 1.25rem;
+  }
+
+  th {
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    background: var(--gray-light);
+    font-weight: 600;
+    border: 1px solid #e0e0e0;
+  }
+
+  td {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #e0e0e0;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+
+  .tip {
+    background: var(--blue-light, rgba(0,102,255,0.06));
+    border-left: 3px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+    padding: 0.75rem 1rem;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin: 1rem 0;
+  }
+
+  @media (max-width: 700px) {
+    .tut-layout { grid-template-columns: 1fr; }
+    .toc { position: static; }
+  }
+
+  @media print {
+    .print-btn, .breadcrumb { display: none; }
+    .tut-layout { grid-template-columns: 1fr; }
+    .toc { position: static; page-break-after: always; }
+    .tut-section { page-break-inside: avoid; }
+    body { font-size: 11pt; }
+    h1 { font-size: 22pt; }
+    h2 { font-size: 14pt; }
+  }
+</style>
