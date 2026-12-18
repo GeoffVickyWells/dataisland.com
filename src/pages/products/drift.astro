@@ -1,0 +1,388 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AppFAQ from "../../components/AppFAQ.astro";
+import AppStoreCTA from "../../components/AppStoreCTA.astro";
+
+const icon = "/images/products/drift/icon.png";
+---
+
+<BaseLayout
+  title="Drift — The Word Association Game"
+  description="Get from one word to another through everyday links: bread to cheese, pig to ham. A new puzzle every day, judged by AI, for Mac, iPhone and iPad."
+>
+
+  <!-- Hero -->
+  <section class="product-hero fade-in">
+    <img src={icon} alt="Drift" class="product-icon" />
+    <h1>Drift</h1>
+    <p class="tagline">From one word to another, one link at a time.</p>
+    <p class="hero-sub">
+      Start on CORK and drift your way to SKY. Each word must be one most people would link with the
+      word before: CORK, JAR, GLASS, SUNLIGHT, SKY. Not spelling, not synonyms: the way words go
+      together in everyday life. A new puzzle every day, the same for everyone.
+    </p>
+    <div class="hero-meta">Mac, iPhone and iPad &nbsp;·&nbsp; Free daily puzzle &nbsp;·&nbsp; Full Game one-time purchase</div>
+    <AppStoreCTA app="drift" />
+  </section>
+
+  <!-- Feature 1: The game -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">〰️</div>
+    <div class="feature-body">
+      <h2>Words that go together.</h2>
+      <p>
+        Bread goes with cheese. A pig gives you ham. A knot is tied in rope. Type the next word and
+        Drift tells you how it's linked, or why it isn't. Par is the length of one natural route;
+        beat it, match it, or take the scenic way.
+      </p>
+      <div class="convert-grid">
+        <div class="convert-item"><strong>BREAD → CHEESE</strong><span>goes with</span></div>
+        <div class="convert-item"><strong>PIG → HAM</strong><span>gives you</span></div>
+        <div class="convert-item"><strong>ROPE → KNOT</strong><span>is tied in</span></div>
+        <div class="convert-item"><strong>FIRE → CANNON</strong><span>everyday phrase</span></div>
+      </div>
+      <p class="detail-note">
+        Opposites don't count, and drifting through a category isn't allowed: LEMON → FRUIT → APPLE
+        would be too easy.
+      </p>
+    </div>
+  </section>
+
+  <!-- Feature 2: Jumps and challenges -->
+  <section class="feature-section fade-in alt">
+    <div class="feature-icon">⚡</div>
+    <div class="feature-body">
+      <h2>Jumps, and arguing with the AI.</h2>
+      <p>
+        English is full of words with two meanings. Use one to leap somewhere new and earn a ⚡ jump
+        bonus: PIER → DOCK → LAW. Another word for the same thing counts, and can open new paths.
+      </p>
+      <p>
+        Think a move should count? Challenge the ruling. Write a sentence making your case, and the
+        AI reconsiders. Win, and your chain shows ⚖️. Two challenges per puzzle.
+      </p>
+    </div>
+  </section>
+
+  <!-- Feature 3: Modes -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">📅</div>
+    <div class="feature-body">
+      <h2>A puzzle every day, and more when you want it.</h2>
+      <ul class="feature-list">
+        <li><strong>Daily</strong> — one free puzzle a day, the same for everyone, new at noon GMT.</li>
+        <li><strong>Daily leaderboard</strong> — compare your points with everyone who played today, in Game Center.</li>
+        <li><strong>Endless</strong> — new puzzles made on your device, always a few ready. Five free a day.</li>
+        <li><strong>Back and Next</strong> — skip a puzzle and come back to it later.</li>
+        <li><strong>Hints</strong> — words linked to where you are, closest to the goal first.</li>
+        <li><strong>Share</strong> — post your chain as a row of 〰️ ⚡ ⚖️ without giving away the words.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Feature 4: AI -->
+  <section class="feature-section fade-in alt">
+    <div class="feature-icon">🧠</div>
+    <div class="feature-body">
+      <h2>Your choice of AI.</h2>
+      <p>
+        Drift knows hundreds of thousands of word links already. For the rest, it asks an AI of your
+        choice: Apple Intelligence, free and private on your device, or a larger model through
+        OpenRouter with your own key.
+      </p>
+      <p class="detail-note">
+        Apple Intelligence needs a device that supports it, with it turned on in Settings.
+        DataIsland never sees your OpenRouter key; it stays in your Keychain.
+      </p>
+    </div>
+  </section>
+
+  <!-- Feature 5: Privacy -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">🔒</div>
+    <div class="feature-body">
+      <h2>No ads, no account, no tracking.</h2>
+      <p>
+        Your puzzles and results stay on your device. Drift has no server. It contacts Apple for
+        purchases and Game Center, and OpenRouter only if you choose it as your AI.
+      </p>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing-section fade-in">
+    <h2>Simple, honest pricing.</h2>
+    <div class="pricing-cards">
+      <div class="pricing-card featured">
+        <h3>Full Game</h3>
+        <div class="price">$4.99</div>
+        <div class="price-detail">one-time purchase · no subscription</div>
+        <ul>
+          <li>Free: the daily puzzle and leaderboard</li>
+          <li>Free: five endless puzzles a day</li>
+          <li>Full Game: endless puzzles, as many as you like</li>
+          <li>One purchase · all your devices</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <AppFAQ items={[
+    {
+      question: "How do I play?",
+      answer: "You get a start word and a goal word. Type a word most people would link with the one before, and keep going until you reach the goal. Par is the length of one natural route."
+    },
+    {
+      question: "Who decides whether a link counts?",
+      answer: "Drift has a built-in map of everyday word links, made from Open English WordNet and ConceptNet and checked by AI. Moves it doesn't know are judged by the AI you choose. If you disagree, challenge the ruling and make your case."
+    },
+    {
+      question: "Are synonyms allowed?",
+      answer: "Yes. Drift tells you the word means the same thing, and it counts as a step. Some synonyms have extra meanings that open new paths, and using one earns a jump bonus."
+    },
+    {
+      question: "Does everyone get the same daily puzzle?",
+      answer: "Yes. Every English player gets the same puzzle, new each day at noon GMT. The daily puzzles are built into the app."
+    },
+    {
+      question: "Do I need an AI?",
+      answer: "Yes. Drift uses Apple Intelligence on supported devices, or OpenRouter with your own key. It's chosen in Settings."
+    },
+    {
+      question: "Is there a subscription?",
+      answer: "No. The daily puzzle and five endless puzzles a day are free. The Full Game is a one-time purchase of $4.99 for unlimited endless puzzles on all your devices."
+    }
+  ]} />
+
+</BaseLayout>
+
+<style>
+  .product-hero {
+    text-align: center;
+    padding: 4rem 0 3rem;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .product-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    margin-bottom: 1.5rem;
+  }
+
+  .product-hero h1 { font-size: 2.75rem; margin-bottom: 0.5rem; }
+
+  .tagline {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 1rem;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-meta { font-size: 0.9rem; color: var(--gray); }
+
+  /* Feature sections */
+  .feature-section {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3.5rem 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .feature-section.alt {
+    background: var(--gray-light);
+    max-width: 100%;
+    padding: 3.5rem 1.5rem;
+    margin: 0;
+    border-bottom: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+
+  .feature-section.alt > * { max-width: 450px; }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+    width: 56px;
+    text-align: center;
+    padding-top: 0.25rem;
+  }
+
+  .feature-body { flex: 1; }
+  .feature-body h2 { font-size: 1.6rem; margin-bottom: 1rem; }
+  .feature-body p { font-size: 1.05rem; line-height: 1.7; margin-bottom: 1rem; }
+
+  .detail-note {
+    font-size: 0.95rem !important;
+    color: var(--gray) !important;
+    font-style: italic;
+    border-left: 3px solid var(--blue-light);
+    padding-left: 1rem;
+  }
+
+  /* Convert examples */
+  .convert-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+  }
+
+  .convert-item {
+    background: #fff;
+    border: 1px solid var(--gray-light);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+  }
+
+  .convert-item span { color: var(--blue); font-weight: 600; }
+
+  /* Temperature list */
+  .temp-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .temp-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .temp-label {
+    display: inline-block;
+    min-width: 64px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  /* Pan grid */
+  .pan-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.25rem 0;
+  }
+
+  .pan-card {
+    background: var(--gray-light);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+
+  .pan-card h3 {
+    font-size: 0.9rem;
+    color: var(--blue);
+    margin-bottom: 0.4rem;
+  }
+
+  .pan-card p { font-size: 0.88rem; color: var(--gray-dark); line-height: 1.5; margin: 0; }
+
+  /* Feature list */
+  .feature-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+  }
+
+  .feature-list li {
+    padding: 0.6rem 0;
+    padding-left: 1.25rem;
+    font-size: 1rem;
+    color: var(--gray-dark);
+    border-bottom: 1px solid var(--gray-light);
+    position: relative;
+  }
+
+  .feature-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--blue);
+  }
+
+  /* Pricing */
+  .pricing-section {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 3.5rem 0;
+    text-align: center;
+    border-bottom: none;
+  }
+
+  .pricing-section h2 { font-size: 1.6rem; margin-bottom: 2rem; }
+
+  .pricing-cards { display: flex; justify-content: center; }
+
+  .pricing-card {
+    flex: 1;
+    max-width: 360px;
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    text-align: left;
+  }
+
+  .pricing-card.featured { background: var(--blue); color: #fff; }
+  .pricing-card h3 { font-size: 1rem; margin-bottom: 0.75rem; color: rgba(255,255,255,0.8); }
+
+  .price { font-size: 2.5rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .price-detail { font-size: 0.8rem; opacity: 0.8; margin-bottom: 1rem; }
+
+  .pricing-card ul { list-style: none; padding: 0; margin-top: 1rem; }
+
+  .pricing-card ul li {
+    font-size: 0.9rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+  }
+
+  .pricing-card ul li::before { content: "✓  "; }
+
+  /* Waitlist */
+  .waitlist-section { padding: 1rem 0 3rem; border-bottom: none; }
+
+  .privacy-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-top: -1.5rem;
+  }
+
+  .privacy-note a { color: var(--gray-dark); text-decoration: underline; }
+  .privacy-note a:hover { color: var(--blue); }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .feature-section,
+    .feature-section.alt { flex-direction: column; gap: 1.25rem; }
+    .convert-grid,
+    .pan-grid { grid-template-columns: 1fr; }
+  }
+</style>

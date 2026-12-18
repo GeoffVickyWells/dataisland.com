@@ -1,0 +1,122 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+const updated = "18 December 2026";
+---
+
+<BaseLayout
+  title="Drift — Privacy Policy"
+  description="Privacy policy for Drift, the word association game for Mac, iPhone and iPad by DataIsland Software LLC."
+>
+
+  <section class="legal fade-in">
+    <div class="breadcrumb"><a href="/privacy">← All Privacy Policies</a></div>
+
+    <h1>Drift — Privacy Policy</h1>
+    <p class="meta">DataIsland Software LLC &nbsp;·&nbsp; Last updated: {updated}</p>
+
+    <p>
+      Drift is a word association game for Mac, iPhone and iPad. This policy explains what data
+      Drift uses, what is stored on your device, and what, if anything, leaves it.
+    </p>
+
+    <h2>Summary</h2>
+    <p>
+      <strong>Drift does not collect personal data.</strong> It has no server, no account, no ads and
+      no analytics. DataIsland receives nothing from the app.
+    </p>
+
+    <h2>What Is Stored on Your Device</h2>
+    <ul>
+      <li><strong>Puzzles</strong>: a few puzzles made ahead, and the last 20 you played, so Back and Next work</li>
+      <li><strong>AI rulings</strong>: the AI's answers about word pairs, so the same move isn't asked twice</li>
+      <li><strong>Your settings</strong>: which AI you use and, for OpenRouter, the model</li>
+      <li><strong>Your OpenRouter key</strong>, if you enter one: kept in your device's Keychain</li>
+    </ul>
+    <p>These are never sent to DataIsland.</p>
+
+    <h2>What Leaves Your Device</h2>
+
+    <h3>Apple Intelligence: Nothing</h3>
+    <p>
+      If you choose Apple Intelligence, moves are checked and puzzles made by Apple's on-device
+      model. Nothing leaves your device.
+    </p>
+
+    <h3>OpenRouter (Optional)</h3>
+    <p>
+      If you choose OpenRouter and enter your own key, Drift sends the words being judged (for
+      example, “fire” and “cannon”), the puzzle chain being rated, and the reason you type for a
+      challenge, to OpenRouter, which passes them to the model you picked. Nothing else is sent.
+      This is handled under <a href="https://openrouter.ai/privacy" rel="noopener">OpenRouter's privacy policy</a>
+      and is billed to your OpenRouter account.
+    </p>
+
+    <h3>Buying the Full Game</h3>
+    <p>
+      Purchases are handled entirely by Apple's App Store. DataIsland receives no payment details
+      or personal information about you.
+    </p>
+
+    <h3>Game Center Leaderboards (Optional)</h3>
+    <p>
+      If you are signed in to Game Center, Drift sends your points for the daily puzzle to Apple's
+      Game Center so they appear on that day's leaderboard under your Game Center nickname. This is
+      handled under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a>.
+      If you are not signed in, nothing is sent.
+    </p>
+
+    <h3>Sharing a Result</h3>
+    <p>
+      If you tap Share, Drift prepares a short line of text and hands it to the system share
+      sheet. Where it goes is your choice.
+    </p>
+
+    <h2>What Drift Does Not Do</h2>
+    <ul>
+      <li>Does not transmit any data to DataIsland's servers</li>
+      <li>Does not require an account or login</li>
+      <li>Does not show ads or track you across apps and websites</li>
+      <li>Does not collect analytics or usage statistics</li>
+      <li>Does not access your contacts, photos, location, files or microphone</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>Drift collects no information from anyone, including children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we make material changes to this policy, we will update the "Last updated" date above.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy:<br />
+      <a href="mailto:support@dataisland.com">support@dataisland.com</a><br />
+      DataIsland Software LLC
+    </p>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .legal {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 0 5rem;
+    border-bottom: none;
+  }
+
+  .breadcrumb { margin-bottom: 2rem; font-size: 0.9rem; }
+
+  .legal h1 { font-size: 2.1rem; margin-bottom: 0.5rem; }
+  .meta { font-size: 0.9rem; color: var(--gray); margin-bottom: 2rem; }
+
+  .legal h2 { margin-top: 2.25rem; margin-bottom: 0.6rem; font-size: 1.2rem; }
+  .legal h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 600; }
+  .legal p  { font-size: 1rem; line-height: 1.7; margin-bottom: 0.9rem; }
+
+  ul {
+    margin: 0.5rem 0 1rem 1.25rem;
+    color: var(--gray-dark);
+  }
+
+  ul li { margin-bottom: 0.4rem; font-size: 0.97rem; line-height: 1.5; }
+</style>

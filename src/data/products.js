@@ -76,6 +76,13 @@ export const products = [
     active: true
   },
   {
+    id: "drift",
+    title: "Drift",
+    icon: "/images/products/drift/icon.png",
+    description: "A word association game. Get from one word to another through everyday links, like bread to cheese, with AI judging every move and a challenge if you disagree. A free puzzle every day for Mac, iPhone and iPad.",
+    active: true
+  },
+  {
     id: "kippu",
     title: "Kippu",
     icon: "/images/products/kippu/icon.png",
