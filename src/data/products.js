@@ -8,7 +8,7 @@ export const appStore = {
   morph:        { url: "https://apps.apple.com/us/app/morph-word-ladder/id6834546211", price: "Free daily puzzle · Full Game $4.99 one-time purchase", store: "App Store" },
   kippu:        { url: "https://apps.apple.com/us/app/kippu-number-dominoes/id6840187973", price: "Free · Full Game $4.99 one-time purchase", store: "App Store" },
   networknotes: { url: "https://apps.apple.com/us/app/network-notes-local-messaging/id6819061711", price: "Free" },
-  panorama:     { url: "https://apps.apple.com/us/app/panorama-location-insights/id6819061396", price: "Free 10-day trial · Panorama Pro $29.99 one-time purchase" },
+  panorama:     { url: "https://apps.apple.com/us/app/panorama-location-insights/id6819061396", price: "Free 10-day trial · Panorama Pro US$29.99 one-time purchase" },
 };
 
 export const products = [
