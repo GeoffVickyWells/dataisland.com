@@ -24,8 +24,7 @@ export const products = [
     title: "PolyWrite",
     icon: "/images/products/polywrite/icon.png",
     description: "The writing app TextEdit should have been. Plain text, rich text, and Markdown in one native Mac editor — with an AI assistant, Apple Translation, 24 themes, and automatic spell check in every language you type.",
-    active: true,
-    launchingFirst: true
+    active: true
   },
   {
     id: "ordina",
