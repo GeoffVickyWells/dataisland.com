@@ -35,7 +35,7 @@ Ten years of puzzles are built into the app. Morph works without an internet con
 
 ## Free, with one optional purchase
 
-The daily four-letter puzzle is free, every day, in every language pairing. The Full Game is a one-time purchase of $4.99, with no subscription. It adds:
+The daily four-letter puzzle is free, every day, in every language pairing. The Full Game is a one-time purchase of US$4.99, with no subscription. It adds:
 
 - **Clever**: a harder daily puzzle with five-letter words (English only).
 - **Practice**: as many extra puzzles as you like.
