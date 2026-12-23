@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { products, appStore } from "../data/products.js";
+import StoreBadges from "../components/StoreBadges.astro";
 ---
 
 <BaseLayout title="DataIsland Software">
@@ -37,11 +38,7 @@ import { products, appStore } from "../data/products.js";
             Learn More
           </a>
         )}
-        {appStore[product.id] && (
-          <a href={appStore[product.id].url} class="cta store">
-            Get it on the {appStore[product.id].store ?? "Mac App Store"}
-          </a>
-        )}
+        {appStore[product.id] && <StoreBadges app={product.id} />}
       </div>
     </section>
   ))}
@@ -175,15 +172,6 @@ import { products, appStore } from "../data/products.js";
   .cta:hover {
     background: #005fa3;
     opacity: 1;
-  }
-
-  .cta.store {
-    margin-left: 0.5rem;
-    background: #000;
-  }
-
-  .cta.store:hover {
-    background: #1a1a1a;
   }
 
   .next-steps {

@@ -4,6 +4,7 @@ import BaseLayout from "./BaseLayout.astro";
 import BlogCover from "../components/BlogCover.astro";
 import BlogCard from "../components/BlogCard.astro";
 import { appStore } from "../data/products.js";
+import StoreBadges from "../components/StoreBadges.astro";
 import { topicInfo, productInfo, readingMinutes, formatDate, type Post } from "../lib/blog";
 
 interface Props {
@@ -111,7 +112,7 @@ const jsonLd = {
                   <h3>{app.title}</h3>
                   <p>{app.description}</p>
                   <div class="app-links">
-                    {listing && <a href={listing.url} class="btn-store">Get it on the {listing.store ?? "Mac App Store"}</a>}
+                    {listing && <StoreBadges app={app.id} />}
                     <a href={`/products/${app.id}`} class="btn-more">Learn more →</a>
                   </div>
                   {listing && <p class="price">{listing.price}</p>}
@@ -300,14 +301,6 @@ const jsonLd = {
   .app-card h3 { margin-bottom: 0.35rem; font-size: 1.25rem; }
   .app-card p { font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem; }
   .app-links { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
-  .btn-store {
-    background: #1a1a1a;
-    color: #fff;
-    padding: 0.6rem 1.1rem;
-    border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.9rem;
-  }
   .btn-more { font-weight: 600; font-size: 0.92rem; }
   .app-card .price { font-size: 0.82rem; color: var(--gray); margin: 0.6rem 0 0; }
 

@@ -1,0 +1,59 @@
+---
+// Apple's official App Store badges, used exactly as supplied
+// (developer.apple.com/app-store/marketing/guidelines): black artwork, never
+// recoloured, dimmed or animated, at least 40px tall, with clear space of a
+// quarter of its height. Only apps that are on the store get a badge.
+// An app on iPhone and Mac (store: "App Store") shows the App Store badge
+// first, then the Mac App Store badge; both lead to the same listing.
+import { appStore } from "../data/products.js";
+
+interface Props {
+  app: string;
+  height?: number;
+}
+
+const { app, height = 40 } = Astro.props;
+const listing = appStore[app];
+const badges = !listing
+  ? []
+  : listing.store === "App Store"
+    ? [
+        { src: "/images/badges/app-store-black.svg", alt: "Download on the App Store", ratio: 119.66407 / 40 },
+        { src: "/images/badges/mac-app-store-black.svg", alt: "Download on the Mac App Store", ratio: 156.10054 / 40 },
+      ]
+    : [{ src: "/images/badges/mac-app-store-black.svg", alt: "Download on the Mac App Store", ratio: 156.10054 / 40 }];
+---
+
+{badges.length > 0 && (
+  <span class="store-badges" style={`--badge-h: ${height}px`}>
+    {badges.map((b) => (
+      <a href={listing.url} class="store-badge">
+        <img src={b.src} alt={b.alt} width={Math.round(height * b.ratio)} height={height} />
+      </a>
+    ))}
+  </span>
+)}
+
+<style>
+  .store-badges {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    /* Apple's clear space: a quarter of the badge height on every side. */
+    gap: calc(var(--badge-h) / 4);
+    margin: calc(var(--badge-h) / 4);
+    vertical-align: middle;
+  }
+
+  .store-badge {
+    display: block;
+    line-height: 0;
+  }
+
+  .store-badge img {
+    display: block;
+    height: var(--badge-h);
+    width: auto;
+  }
+</style>
