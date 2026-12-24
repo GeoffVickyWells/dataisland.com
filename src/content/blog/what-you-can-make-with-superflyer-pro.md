@@ -1,5 +1,5 @@
 ---
-title: "What You Can Make with SuperFlyer Pro: Flyers That Do Something"
+title: "Not Your Grandma's Comic Book App: What You Can Make with SuperFlyer Pro"
 description: "SuperFlyer is a free comic maker for the Mac. SuperFlyer Pro adds the tools a real estate agent, café, salon, charity, school or community group needs: Book Now and Donate pages, maps, QR codes, menus, a Brand Kit and 3D walk-throughs."
 pubDate: 2026-12-24
 topics: [business, publishing]
