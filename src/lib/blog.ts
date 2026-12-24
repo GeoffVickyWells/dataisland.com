@@ -53,6 +53,12 @@ export const topics: Record<string, { label: string; blurb: string; tint: string
     tint: "#ffe9ec",
     ink: "#b3263e",
   },
+  business: {
+    label: "Small Business",
+    blurb: "Flyers, listings, menus and promotion for small businesses, schools and community groups.",
+    tint: "#fff0e0",
+    ink: "#b85c00",
+  },
 };
 
 export function topicInfo(slug: string) {
