@@ -46,4 +46,4 @@ There are no ads, and Morph collects no data at all.
 
 ## Getting started
 
-Download Morph from the App Store for iPhone, iPad or Mac. If you'd like a walkthrough first, the [Morph tutorials](/tutorials/morph) cover everything from your first ladder to the two-language puzzles.
+Download Morph from the App Store for iPhone, iPad or Mac. If you'd like a walkthrough first, the [Morph tutorials](/tutorials/morph/) cover everything from your first ladder to the two-language puzzles.

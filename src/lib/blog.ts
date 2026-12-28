@@ -100,19 +100,19 @@ export function relatedPosts(post: Post, all: Post[], count = 3): Post[] {
 // The long-form guides live under /tutorials as hand-built pages; the blog links to them as well.
 export const guides = [
   {
-    href: "/tutorials/epub-author",
+    href: "/tutorials/epub-author/",
     title: "Are You an ePub Author?",
     blurb: "From FusionMD manuscript to a published ebook on Apple Books and Amazon KDP.",
     app: "fusionmd",
   },
   {
-    href: "/tutorials/print-author",
+    href: "/tutorials/print-author/",
     title: "Are You Ready to Go to Print?",
     blurb: "Tag once, export to IDML, and put a real paperback in front of readers.",
     app: "fusionmd",
   },
   {
-    href: "/tutorials/international-trade",
+    href: "/tutorials/international-trade/",
     title: "Writing for International Trade",
     blurb: "Write in English or French and reach trading partners in their own language.",
     app: "polywrite",

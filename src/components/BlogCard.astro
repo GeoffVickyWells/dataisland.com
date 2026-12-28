@@ -11,7 +11,7 @@ const { post, featured = false } = Astro.props;
 const topic = topicInfo(post.data.topics[0]);
 ---
 
-<a href={`/blog/${post.id}`} class:list={["card", { featured }]}>
+<a href={`/blog/${post.id}/`} class:list={["card", { featured }]}>
   <BlogCover post={post} size={featured ? "large" : "card"} />
   <div class="text">
     <span class="kicker" style={`color:${topic.ink}`}>{featured ? "Latest · " : ""}{topic.label}</span>

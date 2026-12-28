@@ -18,7 +18,7 @@ const { title, description, pubDate, updatedDate, author, topics, apps, cover } 
 const mainTopic = topicInfo(topics[0]);
 const appCards = apps.map(productInfo).filter((p) => p !== undefined);
 const contents = headings.filter((h) => h.depth === 2);
-const url = new URL(`/blog/${post.id}`, Astro.site);
+const url = new URL(`/blog/${post.id}/`, Astro.site);
 
 // Structured data so search engines show the post as an article with its date and author.
 const jsonLd = {
@@ -52,9 +52,9 @@ const jsonLd = {
   <article class="post">
     <header class="post-head">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="/blog">Blog</a>
+        <a href="/blog/">Blog</a>
         <span aria-hidden="true">/</span>
-        <a href={`/blog/topic/${topics[0]}`} style={`color:${mainTopic.ink}`}>{mainTopic.label}</a>
+        <a href={`/blog/topic/${topics[0]}/`} style={`color:${mainTopic.ink}`}>{mainTopic.label}</a>
       </nav>
       <h1>{title}</h1>
       <p class="deck">{description}</p>
@@ -93,7 +93,7 @@ const jsonLd = {
           <p class="side-title">Topics</p>
           {topics.map((t) => {
             const info = topicInfo(t);
-            return <a href={`/blog/topic/${t}`} class="chip" style={`--ink:${info.ink};--tint:${info.tint}`}>{info.label}</a>;
+            return <a href={`/blog/topic/${t}/`} class="chip" style={`--ink:${info.ink};--tint:${info.tint}`}>{info.label}</a>;
           })}
         </div>
       </aside>
@@ -113,7 +113,7 @@ const jsonLd = {
                   <p>{app.description}</p>
                   <div class="app-links">
                     {listing && <StoreBadges app={app.id} />}
-                    <a href={`/products/${app.id}`} class="btn-more">Learn more →</a>
+                    <a href={`/products/${app.id}/`} class="btn-more">Learn more →</a>
                   </div>
                   {listing && <p class="price">{listing.price}</p>}
                 </div>

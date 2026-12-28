@@ -73,4 +73,4 @@ People who work in multiple languages quickly become tired of changing software 
 
 That may sound like a small improvement, but over weeks, months, and years it removes thousands of interruptions. And writing is ultimately about maintaining thought, not managing settings.
 
-> **Don't want to learn a layout at all?** If you can speak the language, macOS Dictation types it for you in the right script. See [No Keyboard for That Language? Just Say It.](/blog/dictate-without-a-keyboard)
+> **Don't want to learn a layout at all?** If you can speak the language, macOS Dictation types it for you in the right script. See [No Keyboard for That Language? Just Say It.](/blog/dictate-without-a-keyboard/)

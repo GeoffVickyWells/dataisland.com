@@ -43,7 +43,7 @@ Spoons look universal, but they aren't:
 
 ## Grams, not cups
 
-Most British recipes measure dry ingredients by weight: 225 g of flour, 175 g of sugar. You can convert these to cups, but you'll lose accuracy, because a cup of flour can weigh anywhere from 120 g to 150 g depending on how you fill it. (We wrote about [why cups and grams don't convert simply](/blog/cups-to-grams-for-baking).) A kitchen scale is the easiest way to follow British baking recipes exactly as written.
+Most British recipes measure dry ingredients by weight: 225 g of flour, 175 g of sugar. You can convert these to cups, but you'll lose accuracy, because a cup of flour can weigh anywhere from 120 g to 150 g depending on how you fill it. (We wrote about [why cups and grams don't convert simply](/blog/cups-to-grams-for-baking/).) A kitchen scale is the easiest way to follow British baking recipes exactly as written.
 
 ## Pan sizes
 

@@ -13,10 +13,10 @@ import StoreBadges from "../components/StoreBadges.astro";
     </p>
     <p class="hero-launch">
       Now on the Mac App Store: <strong>FusionMD</strong>, <strong>KitchenCalc</strong>,
-      <strong>Network Notes</strong> and <strong><a href="/products/panorama">Panorama</a></strong>. New: <strong><a href="/products/morph">Morph</a></strong>,
-      a word ladder game for Mac, iPhone and iPad, and <strong><a href="/products/kippu">Kippu</a></strong>,
+      <strong>Network Notes</strong> and <strong><a href="/products/panorama/">Panorama</a></strong>. New: <strong><a href="/products/morph/">Morph</a></strong>,
+      a word ladder game for Mac, iPhone and iPad, and <strong><a href="/products/kippu/">Kippu</a></strong>,
       a number dominoes game for Mac, iPhone and iPad. Coming soon:
-      <strong><a href="/products/drift">Drift</a></strong>, a word association game.
+      <strong><a href="/products/drift/">Drift</a></strong>, a word association game.
     </p>
   </section>
 
@@ -33,7 +33,7 @@ import StoreBadges from "../components/StoreBadges.astro";
         {!product.active && <span class="coming-soon">Coming Soon</span>}
 
         {product.active && (
-          <a href={`/products/${product.id}`} class="cta">
+          <a href={`/products/${product.id}/`} class="cta">
             Learn More
           </a>
         )}

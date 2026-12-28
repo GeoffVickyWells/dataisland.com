@@ -2,7 +2,7 @@
 const { title, icon, description, id, comingSoon } = Astro.props;
 ---
 
-<a href={comingSoon ? "#" : `/products/${id}`} class={`app-preview ${comingSoon ? "disabled" : ""}`}>
+<a href={comingSoon ? "#" : `/products/${id}/`} class={`app-preview ${comingSoon ? "disabled" : ""}`}>
   <img src={icon} alt={title} />
   <h3>{title}</h3>
   <p>{description}</p>

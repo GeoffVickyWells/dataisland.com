@@ -23,9 +23,9 @@ const usedTopics = Object.keys(topics).filter((t) => posts.some((p) => p.data.to
         plus essays on how we think software should work.
       </p>
       <nav class="topics" aria-label="Topics">
-        <a href="/blog" class="chip active">All posts</a>
+        <a href="/blog/" class="chip active">All posts</a>
         {usedTopics.map((t) => (
-          <a href={`/blog/topic/${t}`} class="chip" style={`--ink:${topics[t].ink};--tint:${topics[t].tint}`}>
+          <a href={`/blog/topic/${t}/`} class="chip" style={`--ink:${topics[t].ink};--tint:${topics[t].tint}`}>
             {topics[t].label}
           </a>
         ))}
