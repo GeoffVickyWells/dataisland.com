@@ -4,7 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="FusionMD Tutorials — DataIsland Software"
-  description="Step-by-step written tutorials for FusionMD — writing in Markdown, AI tools, templates, ePub3 export, screenplay mode, IDML export, translation, and the Writing Coach."
+  description="Step-by-step written tutorials for FusionMD — writing in Markdown, AI tools, templates, ePub3 export, braille, screenplay mode, IDML export, translation, and the Writing Coach."
 >
 
   <div class="tut-wrap">
@@ -45,6 +45,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <li><a href="#t17">Translating a document</a></li>
           <li><a href="#t18">Publishing on Apple Books &amp; Amazon KDP</a></li>
           <li><a href="#t19">Automating FusionMD with AppleScript</a></li>
+          <li><a href="#t20">Making braille</a></li>
         </ol>
       </nav>
 
@@ -692,6 +693,50 @@ end tell</code></pre>
 
           <div class="tip">
             <strong>No "create new document" verb.</strong> FusionMD's dictionary can operate on documents that are already open — including one opened moments earlier from a file — but it does not expose a <code>make new document</code> command for building a blank document purely from a script. Open (via the GUI, or the <code>open</code> command on an existing file) first, then script the rest.
+          </div>
+        </section>
+
+        <!-- ─────────────────────────────────────────── Tutorial 20 -->
+        <section class="tut-section" id="t20">
+          <h2><span class="num">20</span> Making braille</h2>
+          <p class="goal">What you'll learn: turning a Markdown document into braille pages, choosing the braille settings, and saving, proofing or embossing the result.</p>
+
+          <h3>Open the braille preview</h3>
+          <ol class="steps">
+            <li>Open your document in <strong>Markdown mode</strong>. Braille is part of Markdown mode, so the button doesn't appear in the other modes.</li>
+            <li>Set the document language if it isn't English. Each document is translated into the braille code for its own language.</li>
+            <li>Click <strong>Braille</strong> next to Print. The braille window opens with your document as braille pages.</li>
+            <li>Step through the pages with the arrow buttons or the ← and → keys.</li>
+          </ol>
+
+          <h3>Choose the settings</h3>
+          <ol class="steps">
+            <li><strong>Code:</strong> the braille code. It follows the document language; change it if you need another code.</li>
+            <li><strong>Contracted (Grade 2):</strong> turn it off for uncontracted braille. Some codes are uncontracted only.</li>
+            <li><strong>Size:</strong> 40 cells by 25 lines is standard braille paper. Pick another size, or set the cells per line and lines per page yourself.</li>
+            <li><strong>Page numbers</strong>, <strong>Double-sided (interpoint)</strong>, and <strong>Paragraphs</strong> (indented or blocked) set the page layout.</li>
+            <li>Turn on <strong>Show print text under the braille</strong> to see the print words under each braille line.</li>
+          </ol>
+
+          <h3>Check the warnings</h3>
+          <p>
+            The braille window lists anything that needs attention, such as an image
+            with no description or characters the braille code can't show. Add descriptions to
+            your images in Markdown (<code>![A bowl of garlic soup](soup.jpg)</code>) and they're
+            written out in braille.
+          </p>
+
+          <h3>Save, proof or emboss</h3>
+          <ol class="steps">
+            <li><strong>Save BRF…</strong> saves a braille ready file, the North American standard, for embossers, braille displays and notetakers.</li>
+            <li><strong>Save PEF…</strong> saves a portable embosser format file, the European standard. <strong>Save Text…</strong> and <strong>Copy</strong> give you Unicode braille for email or a braille display.</li>
+            <li><strong>Print Proof…</strong> prints the dots with the print words under each line, for sighted checking.</li>
+            <li><strong>Send to Embosser…</strong> sends the braille straight to an embosser. Add the embosser first in System Settings → Printers &amp; Scanners with its maker's driver, and set it to the same page size.</li>
+          </ol>
+
+          <div class="tip">
+            <strong>No embosser?</strong> You can still check your work: preview every page on screen,
+            print a proof, or open the BRF file in free braille software such as BrailleBlaster.
           </div>
         </section>
 

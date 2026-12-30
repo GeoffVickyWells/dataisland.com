@@ -16,7 +16,7 @@ export const products = [
     id: "fusionmd",
     title: "FusionMD",
     icon: "/images/products/fusionmd/icon.png",
-    description: "A native Mac document studio — Markdown editor, AI writing assistant, template engine, and professional publishing pipeline in one app. Exports to IDML for Affinity and InDesign.",
+    description: "A native Mac document studio — Markdown editor, AI writing assistant, template engine, and professional publishing pipeline in one app. Exports to IDML for Affinity and InDesign, and now to braille in 40 languages.",
     active: true
   },
   {

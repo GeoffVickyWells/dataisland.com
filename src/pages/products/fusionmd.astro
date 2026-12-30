@@ -8,7 +8,7 @@ const icon = "/images/products/fusionmd/icon.png";
 
 <BaseLayout
   title="FusionMD — From First Word to Final Layout"
-  description="FusionMD is a native Mac writing studio — Markdown editor, AI assistant, ePub3 export, 40 languages with RTL support, and professional IDML publishing pipeline."
+  description="FusionMD is a native Mac writing studio — Markdown editor, AI assistant, ePub3 export, braille in 40 languages, RTL support, and a professional IDML publishing pipeline."
 >
 
   <!-- Hero -->
@@ -19,7 +19,7 @@ const icon = "/images/products/fusionmd/icon.png";
     <p class="hero-sub">
       A native Mac document studio that combines a beautiful Markdown editor, an AI writing
       assistant, a template engine, and a professional publishing pipeline — all in one app.
-      The only Markdown editor that exports to ePub3, Affinity, and InDesign.
+      The only Markdown editor that exports to ePub3, Affinity, and InDesign — and now to braille.
     </p>
     <div class="hero-meta">macOS 14 Sonoma or later &nbsp;·&nbsp; 30-day free trial &nbsp;·&nbsp; One-time purchase</div>
     <AppStoreCTA app="fusionmd" />
@@ -40,7 +40,7 @@ const icon = "/images/products/fusionmd/icon.png";
     <div class="level">
       <div class="level-num">03</div>
       <h3>Publish</h3>
-      <p>Import from Word, RTF, EPUB, and eight formats. Export to ePub3, IDML, PDF, Word, HTML, and more. One app for the full document lifecycle.</p>
+      <p>Import from Word, RTF, EPUB, and eight formats. Export to ePub3, IDML, PDF, Word, HTML, braille, and more. One app for the full document lifecycle.</p>
     </div>
   </section>
 
@@ -472,6 +472,50 @@ const icon = "/images/products/fusionmd/icon.png";
     </div>
   </section>
 
+  <!-- Feature: Braille -->
+  <section class="feature-section fade-in">
+    <div class="feature-icon">⠃</div>
+    <div class="feature-body">
+      <h2>Braille, built in.</h2>
+      <p>
+        FusionMD turns any Markdown document into braille, ready for an embosser, a braille
+        display or a notetaker. In Markdown mode, click <strong>Braille</strong> next to Print
+        and your document appears as embossed braille pages, contracted or uncontracted, laid
+        out to North American braille formats.
+      </p>
+      <p>
+        Headings, lists, tables, emphasis and page numbers follow braille formatting rules, so
+        the result reads the way a braille reader expects, not like print squeezed into dots.
+        Translation uses liblouis, the open-source braille engine used by braille software
+        worldwide.
+      </p>
+      <img src="/images/products/fusionmd/braille.jpg" alt="FusionMD's braille window showing a recipe handout as braille dot pages, with the print words under each line" class="feature-shot" loading="lazy" />
+      <div class="mini-feature-grid">
+        <div class="mini-feature">
+          <h3>Every document language</h3>
+          <p>Each document goes into the braille code for its own language: Unified English Braille, French, Spanish, German and the rest of FusionMD's 40 languages.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>Embosser-ready files</h3>
+          <p>Save BRF (the North American standard) or PEF, copy Unicode braille, or send the pages straight to an embosser.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>Print Proof</h3>
+          <p>Print the braille dots with the print words under each line, so a sighted teacher or editor can check the work.</p>
+        </div>
+        <div class="mini-feature">
+          <h3>Accessible images</h3>
+          <p>Each image's description is written out in braille, and FusionMD warns you about any image that has none.</p>
+        </div>
+      </div>
+      <div class="callout">
+        Set the page size (40 cells by 25 lines is standard), double-sided interpoint pages,
+        page numbers, and indented or blocked paragraphs. No embosser needed to try it: preview
+        every page on screen.
+      </div>
+    </div>
+  </section>
+
   <!-- Feature: Import -->
   <section class="feature-section fade-in">
     <div class="feature-icon">📥</div>
@@ -614,6 +658,7 @@ const icon = "/images/products/fusionmd/icon.png";
           <li>IDML export</li>
           <li>AI assistant (Apple Intelligence or OpenRouter)</li>
           <li>Fountain screenplay mode</li>
+          <li>Braille: BRF &amp; PEF, embosser output, print proofs</li>
           <li>40 languages with RTL support</li>
           <li>Full Writing Coach — spell check, grammar, thesaurus, dictionary &amp; more</li>
         </ul>
@@ -629,12 +674,13 @@ const icon = "/images/products/fusionmd/icon.png";
           <li>ePub3 export</li>
           <li>IDML export to Affinity &amp; InDesign</li>
           <li>Fountain mode</li>
+          <li>Braille in 40 languages</li>
           <li>Buy once · yours forever</li>
         </ul>
       </div>
     </div>
     <p class="pricing-compare">
-      Comparable to iA Writer (US$49.99) — with templates, ePub3 export, IDML export, 40 languages with RTL, and Fountain mode that iA Writer doesn't have.
+      Comparable to iA Writer (US$49.99) — with templates, ePub3 export, IDML export, braille, 40 languages with RTL, and Fountain mode that iA Writer doesn't have.
     </p>
   </section>
 
@@ -651,6 +697,14 @@ const icon = "/images/products/fusionmd/icon.png";
     {
       question: "Can FusionMD export ePub3 ebooks?",
       answer: "Yes. The Metadata panel lets you set the title, author, description, language, and cover image for your document. Export to ePub3 and those fields are embedded in the file exactly as ebook distributors expect. Markdown headings become chapter entries in the ePub's table of contents automatically. The document language travels into the ePub metadata and sets the correct reading direction — including right-to-left for Arabic and Hebrew. No third-party tools are required — FusionMD includes a built-in ePub3 exporter as well as a Pandoc-based alternative path for extended metadata control."
+    },
+    {
+      question: "Can FusionMD produce braille?",
+      answer: "Yes. In Markdown mode, click Braille next to Print to see your document as braille pages. Choose contracted (Grade 2) or uncontracted braille, the page size, page numbers, interpoint and paragraph style, then save a BRF or PEF file, copy Unicode braille, print a proof with the print words under each line, or send it straight to an embosser. Each document is translated into the braille code for its own language, across all 40 of FusionMD's languages. Translation uses liblouis, the open-source braille engine, and runs entirely on your Mac."
+    },
+    {
+      question: "Do I need a braille embosser to use the braille feature?",
+      answer: "No. Every page is previewed on screen as braille dots, and you can show the print words under each line. A BRF file opens on braille displays, notetakers and in braille software such as BrailleBlaster. If you do have an embosser, set it up in System Settings → Printers & Scanners with its maker's driver, and FusionMD sends the braille to it directly."
     },
     {
       question: "What are Boilerplates and how do I use them?",
@@ -689,6 +743,7 @@ const icon = "/images/products/fusionmd/icon.png";
 </BaseLayout>
 
 <style>
+  .feature-shot { width: 100%; max-width: 900px; border-radius: 12px; box-shadow: 0 14px 40px rgba(0,0,0,0.2); margin: 1.25rem 0; }
   .product-hero {
     text-align: center;
     padding: 4rem 0 3rem;
